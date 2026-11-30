@@ -21,7 +21,7 @@ const chapterRoles=[
 {title:"Athletics Chairman",name:"Zachary Faubion",since:"2026-11-29",email:"zach.faubion04@gmail.com",phone:"(210) 427-2880",image:"assets/leadership/zachary-faubion-president.png",description:"Coordinates chapter athletics, intramural participation, and competitive opportunities."},
 {title:"Public Relations Chairman",name:"Jakob Becker",since:"2026-11-29",email:"jakob.beck204@gmail.com",phone:"(737) 217-6131",description:"Shares chapter news, achievements, events, and community involvement across public channels."},
 {title:"Campus Involvement Chairman",name:"Amani Singh",since:"2026-08-26",email:"amaniesingh2007@gmail.com",phone:"(956) 927-4513",image:"assets/official/athletics/amani-singh.webp",description:"Encourages members to participate in student organizations, campus programs, and leadership opportunities."},
-{title:"Webmaster",name:"Ace Dowling",since:"2026-11-30",email:"ace@verdevista.net",phone:"(646) 923-3903",description:"Maintains the chapter website and keeps chapter information, events, and member achievements up to date."},
+{title:"Webmaster",name:"Ace Dowling",since:"2026-11-30",email:"ace@verdevista.net",phone:"(646) 923-3903",image:"assets/leadership/ace-dowling.jpg",description:"Maintains the chapter website and keeps chapter information, events, and member achievements up to date."},
 {title:"Social Chairman",name:"Zachary Johnson",since:"2026-11-29",email:"johnsonz85@yahoo.com",phone:"(972) 809-6610",description:"Plans responsible social programming and coordinates event logistics with campus and chapter partners."}
 ];
 const upcomingEvents=[];
