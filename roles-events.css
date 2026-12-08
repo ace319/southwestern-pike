@@ -61,3 +61,59 @@
 .role-contacts{display:flex;margin-top:16px;gap:8px;flex-direction:column;order:3}.role-contacts a{color:#eee3df;font:500 .78rem/1.5 var(--sans);overflow-wrap:anywhere;text-underline-offset:3px}.role-contacts a:hover{color:var(--gold)}.role-contacts a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 @media(max-width:1000px){.roles-list{grid-template-columns:repeat(2,minmax(0,320px))}}
 @media(max-width:700px){.roles-list{grid-template-columns:minmax(0,360px)}.role-media{height:310px}.role-copy p{min-height:0}}
+
+.leadership-announcement-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+  align-items: center;
+  color: white;
+  background: var(--garnet-dark);
+}
+
+.leadership-announcement-copy {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding: clamp(22px, 5vw, 60px);
+}
+
+.leadership-announcement-copy h2 {
+  margin: 0 0 8px;
+  font: 800 clamp(2rem, 4.5vw, 4rem)/.95 var(--display);
+  text-transform: uppercase;
+}
+
+.leadership-announcement-copy a {
+  color: var(--gold);
+  text-underline-offset: 4px;
+}
+
+.leadership-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.leadership-photo {
+  display: block;
+  min-width: 0;
+  background: var(--garnet-dark);
+}
+
+.leadership-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.leadership-photo:focus-visible,
+.leadership-announcement-copy a:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  .leadership-announcement-feature { grid-template-columns: minmax(0, 1fr); }
+  .leadership-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+}
