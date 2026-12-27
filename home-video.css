@@ -86,29 +86,47 @@
 
 .hero-video-frame{
   position:relative;
-  width:min(100%,720px);
+  display:block;
+  width:min(100%,clamp(170px,26vw,280px));
   overflow:hidden;
-  aspect-ratio:16/9;
+  aspect-ratio:9/16;
   border:1px solid rgba(255,255,255,.18);
   border-radius:18px;
   background:#050505;
+  color:white;
+  text-decoration:none;
   box-shadow:0 28px 70px rgba(0,0,0,.38);
 }
 
-.hero-video-frame:after{
-  position:absolute;
-  z-index:2;
-  inset:0;
-  content:"";
-  pointer-events:none;
-  background:radial-gradient(ellipse at center,transparent 42%,rgba(0,0,0,.44) 100%),linear-gradient(0deg,rgba(0,0,0,.34),transparent 38%);
-}
-
-.hero-video video{
+.hero-video-frame img{
   display:block;
   width:100%;
   height:100%;
-  object-fit:cover;
+  object-fit:contain;
+}
+
+.hero-video-label{
+  position:absolute;
+  inset:auto 0 16px;
+  padding-inline:10px;
+  font:700 1.15rem/1.2 var(--display);
+  text-align:center;
+}
+
+.hero-video-label small{
+  display:block;
+  margin-top:4px;
+  color:#d3ae5f;
+  font:600 .75rem/1.4 var(--sans);
+}
+
+.hero-video-frame:hover small{
+  text-decoration:underline;
+}
+
+.hero-video-frame:focus-visible{
+  outline:3px solid #d3ae5f;
+  outline-offset:4px;
 }
 
 .hero-video-word{
@@ -144,7 +162,7 @@
 
 @media(max-width:900px){
   .hero-video{
-    height:620px;
+    height:auto;
     min-height:620px;
     padding:58px 24px;
   }
@@ -160,7 +178,6 @@
   }
 
   .hero-video{
-    height:430px;
     min-height:430px;
     padding:44px 12px;
     gap:16px;
